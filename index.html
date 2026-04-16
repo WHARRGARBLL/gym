@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Digital Enterprise Lab — Web Development Agency</title>
+  <meta name="description" content="Digital Enterprise Lab builds high-performance websites, e-commerce stores, and landing pages that convert visitors into customers."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="responsive.css"/>
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-mark">DEL</span>
+        <span class="logo-text">Digital Enterprise Lab</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#process">Process</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact" class="nav-cta">Get a Quote</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for new projects
+      </div>
+      <h1 class="hero-headline">
+        We Build Websites<br/>
+        <span class="headline-accent">That Actually Work.</span>
+      </h1>
+      <p class="hero-sub">
+        High-performance websites, e-commerce stores, and landing pages engineered for real business results — not just pretty pixels.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">
+          <i class="fa-solid fa-bolt"></i>
+          Get a Free Quote
+        </a>
+        <a href="#portfolio" class="btn btn-ghost">
+          View Portfolio
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Projects Delivered</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">98%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">3 Days</span>
+          <span class="stat-label">Avg. Turnaround</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Services Built for Growth</h2>
+        <p class="section-sub">From first draft to final launch — every service is engineered around one goal: your business results.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-delay="0">
+          <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+          <h3>Website Design</h3>
+          <p>Custom, conversion-focused designs that reflect your brand and captivate visitors from the first second.</p>
+          <a href="#contact" class="service-link">Get started <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-delay="1">
+          <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Website Development</h3>
+          <p>Clean, fast, and scalable code. We build websites that load in under 2 seconds and rank well on Google.</p>
+          <a href="#contact" class="service-link">Get started <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-delay="2">
+          <div class="service-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+          <h3>E-commerce Development</h3>
+          <p>Full-featured online stores built to sell — product pages, checkout flows, payment gateways, and beyond.</p>
+          <a href="#contact" class="service-link">Get started <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-delay="3">
+          <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+          <h3>Landing Page Design</h3>
+          <p>High-converting single pages designed for ads, launches, and campaigns. Every element earns its place.</p>
+          <a href="#contact" class="service-link">Get started <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-delay="4">
+          <div class="service-icon"><i class="fa-solid fa-rotate"></i></div>
+          <h3>Website Redesign</h3>
+          <p>Transform your outdated site into a modern, high-performance asset without losing what already works.</p>
+          <a href="#contact" class="service-link">Get started <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-delay="5">
+          <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Maintenance & Support</h3>
+          <p>Ongoing care, updates, backups, and security monitoring so your website stays fast and secure 24/7.</p>
+          <a href="#contact" class="service-link">Get started <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PORTFOLIO ===================== -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Work</span>
+        <h2 class="section-title">Built to Impress</h2>
+        <p class="section-sub">A curated selection of projects we're proud to have delivered.</p>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <div class="portfolio-img">
+            <img src="a1.png" alt="AgroMart BD"/>
+            <div class="portfolio-overlay">
+              <a href="https://timeexbd.com/" class="btn btn-small btn-primary" target="_blank">Visit Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h4>AgroMart BD</h4>
+            <span class="portfolio-type">E-commerce / Agriculture</span>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img">
+            <img src="https://placehold.co/600x380/0d1117/f59e0b?text=SwiftLegal+LLP" alt="SwiftLegal LLP"/>
+            <div class="portfolio-overlay">
+              <a href="#" class="btn btn-small btn-primary" target="_blank">Visit Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h4>SwiftLegal LLP</h4>
+            <span class="portfolio-type">Corporate / Legal</span>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img">
+            <img src="https://placehold.co/600x380/0d1117/a78bfa?text=NomadEats" alt="NomadEats"/>
+            <div class="portfolio-overlay">
+              <a href="#" class="btn btn-small btn-primary" target="_blank">Visit Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h4>NomadEats</h4>
+            <span class="portfolio-type">Food Delivery / Startup</span>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img">
+            <img src="https://placehold.co/600x380/0d1117/34d399?text=Prestige+Homes" alt="Prestige Homes"/>
+            <div class="portfolio-overlay">
+              <a href="#" class="btn btn-small btn-primary" target="_blank">Visit Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h4>Prestige Homes</h4>
+            <span class="portfolio-type">Real Estate / Property</span>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img">
+            <img src="https://placehold.co/600x380/0d1117/f97316?text=FitCore+Studio" alt="FitCore Studio"/>
+            <div class="portfolio-overlay">
+              <a href="#" class="btn btn-small btn-primary" target="_blank">Visit Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h4>FitCore Studio</h4>
+            <span class="portfolio-type">Fitness / Health</span>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img">
+            <img src="https://placehold.co/600x380/0d1117/38bdf8?text=EduBridge+Academy" alt="EduBridge Academy"/>
+            <div class="portfolio-overlay">
+              <a href="#" class="btn btn-small btn-primary" target="_blank">Visit Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <h4>EduBridge Academy</h4>
+            <span class="portfolio-type">Education / EdTech</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRICING ===================== -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pricing</span>
+        <h2 class="section-title">Transparent. No Surprises.</h2>
+        <p class="section-sub">Pick the package that fits your stage. Every plan includes clean code, fast delivery, and full ownership.</p>
+      </div>
+      <div class="pricing-grid">
+        <!-- Basic -->
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <span class="plan-name">Basic</span>
+            <div class="plan-price">
+              <span class="price-currency">৳</span>
+              <span class="price-amount">15,000</span>
+            </div>
+            <p class="plan-ideal">Ideal for freelancers & small businesses</p>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-check"></i> Up to 5 Pages</li>
+            <li><i class="fa-solid fa-check"></i> Mobile Responsive Design</li>
+            <li><i class="fa-solid fa-check"></i> Contact Form Integration</li>
+            <li><i class="fa-solid fa-check"></i> Basic SEO Setup</li>
+            <li><i class="fa-solid fa-check"></i> 7-Day Delivery</li>
+            <li><i class="fa-solid fa-check"></i> 1 Revision Round</li>
+            <li class="feature-off"><i class="fa-solid fa-xmark"></i> E-commerce</li>
+            <li class="feature-off"><i class="fa-solid fa-xmark"></i> CMS Integration</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-full">Get Started</a>
+        </div>
+        <!-- Standard -->
+        <div class="pricing-card pricing-featured">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-header">
+            <span class="plan-name">Standard</span>
+            <div class="plan-price">
+              <span class="price-currency">৳</span>
+              <span class="price-amount">35,000</span>
+            </div>
+            <p class="plan-ideal">Perfect for growing brands & startups</p>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-check"></i> Up to 15 Pages</li>
+            <li><i class="fa-solid fa-check"></i> Custom UI/UX Design</li>
+            <li><i class="fa-solid fa-check"></i> CMS Integration</li>
+            <li><i class="fa-solid fa-check"></i> Advanced SEO Setup</li>
+            <li><i class="fa-solid fa-check"></i> Blog / News Section</li>
+            <li><i class="fa-solid fa-check"></i> 14-Day Delivery</li>
+            <li><i class="fa-solid fa-check"></i> 3 Revision Rounds</li>
+            <li><i class="fa-solid fa-check"></i> 1-Month Free Support</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-full">Get Started</a>
+        </div>
+        <!-- Premium -->
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <span class="plan-name">Premium</span>
+            <div class="plan-price">
+              <span class="price-currency">৳</span>
+              <span class="price-amount">70,000</span>
+            </div>
+            <p class="plan-ideal">For businesses that need it all</p>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-check"></i> Unlimited Pages</li>
+            <li><i class="fa-solid fa-check"></i> E-commerce Full Setup</li>
+            <li><i class="fa-solid fa-check"></i> Payment Gateway</li>
+            <li><i class="fa-solid fa-check"></i> Full SEO + Analytics</li>
+            <li><i class="fa-solid fa-check"></i> Speed & Performance Tuning</li>
+            <li><i class="fa-solid fa-check"></i> 21-Day Delivery</li>
+            <li><i class="fa-solid fa-check"></i> Unlimited Revisions</li>
+            <li><i class="fa-solid fa-check"></i> 3-Month Free Support</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-full">Get Started</a>
+        </div>
+      </div>
+      <p class="pricing-note"><i class="fa-solid fa-circle-info"></i> Custom enterprise pricing available. <a href="#contact">Talk to us.</a></p>
+    </div>
+  </section>
+
+  <!-- ===================== WHY US ===================== -->
+  <section class="why-us section" id="why-us">
+    <div class="container">
+      <div class="why-us-inner">
+        <div class="why-us-left">
+          <span class="section-tag">Why DEL</span>
+          <h2 class="section-title">The Difference is in the Details</h2>
+          <p class="why-us-desc">
+            Most agencies hand you a template and call it a website. We build digital infrastructure — with intent, precision, and accountability.
+          </p>
+          <a href="#contact" class="btn btn-primary">Let's Work Together <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="why-us-right">
+          <div class="advantage-item">
+            <div class="advantage-icon"><i class="fa-solid fa-gauge-high"></i></div>
+            <div class="advantage-text">
+              <h4>Blazing Fast Delivery</h4>
+              <p>Typical projects ship in 3–7 days, not weeks. You move fast; we match your speed.</p>
+            </div>
+          </div>
+          <div class="advantage-item">
+            <div class="advantage-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <div class="advantage-text">
+              <h4>Mobile-First by Default</h4>
+              <p>Every website is built mobile-first. 70% of your visitors are on phones — we design for that reality.</p>
+            </div>
+          </div>
+          <div class="advantage-item">
+            <div class="advantage-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <div class="advantage-text">
+              <h4>SEO-Engineered Structure</h4>
+              <p>Clean code, semantic HTML, and proper meta setups give your site a head start in search rankings.</p>
+            </div>
+          </div>
+          <div class="advantage-item">
+            <div class="advantage-icon"><i class="fa-solid fa-headset"></i></div>
+            <div class="advantage-text">
+              <h4>Direct Access to the Team</h4>
+              <p>No middlemen, no account managers. You talk directly to the people building your site.</p>
+            </div>
+          </div>
+          <div class="advantage-item">
+            <div class="advantage-icon"><i class="fa-solid fa-file-code"></i></div>
+            <div class="advantage-text">
+              <h4>You Own Everything</h4>
+              <p>Full source code, full IP, full admin access. No lock-in, no subscriptions, no surprises.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROCESS ===================== -->
+  <section class="process section" id="process">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">How We Work</span>
+        <h2 class="section-title">5 Steps. Zero Confusion.</h2>
+        <p class="section-sub">A clear, structured process that keeps you in the loop from day one to launch day.</p>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <div class="step-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+            <h4>Requirements</h4>
+            <p>We deep-dive into your goals, audience, and competitors to define exactly what your website needs to achieve.</p>
+          </div>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <div class="step-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+            <h4>Design</h4>
+            <p>High-fidelity mockups crafted around your brand identity — every layout decision justified by conversion logic.</p>
+          </div>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <div class="step-icon"><i class="fa-solid fa-terminal"></i></div>
+            <h4>Development</h4>
+            <p>Clean, fast, and fully responsive code built to perform — with SEO structure and performance baked in from the start.</p>
+          </div>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <div class="step-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4>Review</h4>
+            <p>You test it. You break it. We fix it. Revision rounds ensure the final product matches your expectations exactly.</p>
+          </div>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <div class="step-icon"><i class="fa-solid fa-rocket"></i></div>
+            <h4>Launch</h4>
+            <p>Go live with confidence. Domain setup, hosting config, and post-launch support included on every project.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Client Words</span>
+        <h2 class="section-title">Don't Take Our Word for It</h2>
+        <p class="section-sub">Real feedback from real clients who've seen real results.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Digital Enterprise Lab delivered a website that I genuinely use to close deals. The design was sharp, the delivery was ahead of schedule, and they responded to every message within hours. Worth every taka."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RK</div>
+            <div class="author-info">
+              <strong>Rahul Karim</strong>
+              <span>CEO, Prestige Homes BD</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card testimonial-featured">
+          <div class="testimonial-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">"We had tried two agencies before DEL. Both gave us generic templates and disappeared. DEL built us a custom e-commerce store that actually sells — our online revenue doubled within the first month."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">TI</div>
+            <div class="author-info">
+              <strong>Tahmina Islam</strong>
+              <span>Founder, AgroMart BD</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Exceptional work. The landing page they built for our fitness studio gets us 20+ inquiries a week. The design was clean, fast, and converted immediately. Highly recommend for any serious business."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SA</div>
+            <div class="author-info">
+              <strong>Sabbir Ahmed</strong>
+              <span>Director, FitCore Studio</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA BANNER ===================== -->
+  <section class="cta-banner section">
+    <div class="cta-orb"></div>
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <h2>Ready to Build Your Website?</h2>
+        <p>Join 50+ businesses that trusted DEL to power their digital presence. Let's build something great together.</p>
+      </div>
+      <a href="#contact" class="btn btn-primary btn-large">
+        <i class="fa-solid fa-calendar-check"></i>
+        Book a Free Consultation
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT FORM ===================== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-left">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">Let's Talk About Your Project</h2>
+          <p class="contact-desc">Fill in the form and we'll get back to you within 2 hours — or reach us directly below.</p>
+          <div class="contact-channels">
+            <a href="https://wa.me/8801724472837" target="_blank" class="channel-item channel-wa">
+              <i class="fa-brands fa-whatsapp"></i>
+              <div>
+                <strong>WhatsApp Us</strong>
+                <span>+880 1724-472837</span>
+              </div>
+            </a>
+            <a href="tel:+8801724472837" class="channel-item channel-call">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <strong>Call Us</strong>
+                <span>+880 1724-472837</span>
+              </div>
+            </a>
+            <div class="channel-item channel-mail">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <strong>Email Us</strong>
+                <span>hello@digitalenterpriselab.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required/>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required/>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+880 1XXX-XXXXXX"/>
+              </div>
+              <div class="form-group">
+                <label for="project-type">Project Type</label>
+                <select id="project-type" name="project_type">
+                  <option value="" disabled selected>Select a service</option>
+                  <option>Website Design</option>
+                  <option>Website Development</option>
+                  <option>E-commerce Development</option>
+                  <option>Landing Page Design</option>
+                  <option>Website Redesign</option>
+                  <option>Maintenance & Support</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="budget">Budget Range</label>
+              <select id="budget" name="budget">
+                <option value="" disabled selected>Select your budget</option>
+                <option>Under ৳15,000</option>
+                <option>৳15,000 – ৳35,000</option>
+                <option>৳35,000 – ৳70,000</option>
+                <option>৳70,000+</option>
+                <option>Let's Discuss</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your project, goals, and any specific requirements..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span id="btnText"><i class="fa-solid fa-paper-plane"></i> Send Message</span>
+              <span id="btnLoader" style="display:none;"><i class="fa-solid fa-spinner fa-spin"></i> Sending...</span>
+            </button>
+            <div id="formSuccess" class="form-success" style="display:none;">
+              <i class="fa-solid fa-circle-check"></i> Message sent! We'll reach out within 2 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BLOG ===================== -->
+  <section class="blog section" id="blog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Insights</span>
+        <h2 class="section-title">From the Lab</h2>
+        <p class="section-sub">Practical knowledge on web performance, design trends, and growing your business online.</p>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card blog-featured">
+          <div class="blog-img">
+            <img src="https://placehold.co/800x440/0d1117/00d4aa?text=Blog+Post+1" alt="Why Your Website Speed is Killing Your Conversions"/>
+            <span class="blog-tag">Performance</span>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span><i class="fa-regular fa-calendar"></i> April 10, 2025</span>
+              <span><i class="fa-regular fa-clock"></i> 5 min read</span>
+            </div>
+            <h3>Why Your Website Speed is Killing Your Conversions (And What to Do About It)</h3>
+            <p>A 1-second delay in page load time causes a 7% drop in conversions. Here's the exact checklist we use on every project to keep sites blazing fast.</p>
+            <a href="#" class="blog-read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <div class="blog-side">
+          <article class="blog-card">
+            <div class="blog-img blog-img-small">
+              <img src="https://placehold.co/400x220/0d1117/f59e0b?text=Blog+Post+2" alt="5 Website Mistakes Costing You Customers"/>
+              <span class="blog-tag">Design</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span><i class="fa-regular fa-calendar"></i> March 28, 2025</span>
+                <span><i class="fa-regular fa-clock"></i> 4 min read</span>
+              </div>
+              <h3>5 Website Mistakes That Are Quietly Costing You Customers</h3>
+              <p>Most business owners don't realize their website is actively turning customers away. Here's what to fix first.</p>
+              <a href="#" class="blog-read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="blog-card">
+            <div class="blog-img blog-img-small">
+              <img src="https://placehold.co/400x220/0d1117/a78bfa?text=Blog+Post+3" alt="SEO for Small Businesses in Bangladesh"/>
+              <span class="blog-tag">SEO</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span><i class="fa-regular fa-calendar"></i> March 14, 2025</span>
+                <span><i class="fa-regular fa-clock"></i> 6 min read</span>
+              </div>
+              <h3>The No-BS Guide to SEO for Small Businesses in Bangladesh</h3>
+              <p>Local SEO doesn't have to be complicated. This is the exact framework we use to get clients ranking on page 1.</p>
+              <a href="#" class="blog-read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-mark">DEL</span>
+            <span class="logo-text">Digital Enterprise Lab</span>
+          </a>
+          <p>We build websites that work hard for your business — every line of code, every pixel, engineered for results.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://wa.me/8801724472837" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#process">Our Process</a></li>
+            <li><a href="#blog">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#contact">Website Design</a></li>
+            <li><a href="#contact">Website Development</a></li>
+            <li><a href="#contact">E-commerce</a></li>
+            <li><a href="#contact">Landing Pages</a></li>
+            <li><a href="#contact">Maintenance</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul class="footer-contact-list">
+            <li><i class="fa-solid fa-location-dot"></i> Dhaka, Bangladesh</li>
+            <li><a href="tel:+8801724472837"><i class="fa-solid fa-phone"></i> +880 1724-472837</a></li>
+            <li><a href="https://wa.me/8801724472837"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a></li>
+            <li><a href="mailto:hello@digitalenterpriselab.com"><i class="fa-solid fa-envelope"></i> hello@digitalenterpriselab.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2025 Digital Enterprise Lab. All rights reserved.</p>
+        <p>Built with intent, shipped with precision.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== FLOATING BUTTONS ===================== -->
+  <div class="floating-actions">
+    <a href="https://wa.me/8801724472837" class="float-btn float-wa" target="_blank" aria-label="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+      <span class="float-tooltip">Chat on WhatsApp</span>
+    </a>
+    <a href="tel:+8801724472837" class="float-btn float-call" aria-label="Call Us">
+      <i class="fa-solid fa-phone"></i>
+      <span class="float-tooltip">Call Us Now</span>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

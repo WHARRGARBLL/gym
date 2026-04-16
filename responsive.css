@@ -1,0 +1,257 @@
+/* ============================================================
+   Digital Enterprise Lab — Responsive Stylesheet
+   Breakpoints:
+     xl:   1180px (container edge)
+     lg:   1024px
+     md:    768px
+     sm:    640px
+     xs:    480px
+   ============================================================ */
+
+/* ── Large Tablet / Small Desktop (max 1024px) ─────────────── */
+@media (max-width: 1024px) {
+
+  .section { padding: 80px 0; }
+
+  /* Navbar */
+  .logo-text { display: none; }
+
+  /* Hero */
+  .hero-headline { font-size: clamp(2.2rem, 5.5vw, 3.6rem); }
+  .hero-stats { gap: 20px; }
+
+  /* Services */
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+
+  /* Portfolio */
+  .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+
+  /* Pricing */
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+  .pricing-featured { transform: none; }
+  .pricing-featured:hover { transform: translateY(-4px); }
+
+  /* Why Us */
+  .why-us-inner { grid-template-columns: 1fr; gap: 48px; }
+  .why-us-left .section-title { font-size: 2rem; }
+
+  /* Process */
+  .process-timeline {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+  .process-step { width: 100%; max-width: 440px; }
+  .process-connector {
+    width: 2px;
+    height: 32px;
+    background: linear-gradient(180deg, var(--teal), rgba(0,212,170,0.2));
+    margin: 0 auto;
+  }
+  .process-connector::after {
+    right: -4px;
+    top: auto;
+    bottom: -4px;
+  }
+  .step-content { text-align: left; display: flex; gap: 16px; align-items: flex-start; }
+  .step-icon { margin: 0; flex-shrink: 0; }
+  .step-content h4 { margin-bottom: 4px; }
+  .step-content p { max-width: none; margin: 0; }
+
+  /* Testimonials */
+  .testimonials-grid { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
+
+  /* CTA */
+  .cta-inner { flex-direction: column; text-align: center; gap: 28px; }
+  .cta-text p { margin: 0 auto; }
+
+  /* Contact */
+  .contact-inner { grid-template-columns: 1fr; gap: 48px; }
+
+  /* Blog */
+  .blog-grid { grid-template-columns: 1fr; }
+  .blog-side { display: grid; grid-template-columns: repeat(2, 1fr); }
+
+  /* Footer */
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+
+/* ── Tablet (max 768px) ────────────────────────────────────── */
+@media (max-width: 768px) {
+
+  .section { padding: 64px 0; }
+  .section-header { margin-bottom: 44px; }
+
+  /* Navbar — hamburger mode */
+  .logo-text { display: block; font-size: 0.85rem; }
+  .hamburger { display: flex; }
+  .nav-links {
+    display: none;
+    position: fixed;
+    top: 68px;
+    left: 0; right: 0;
+    background: rgba(8, 12, 20, 0.98);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    gap: 0;
+    padding: 16px 0 24px;
+    z-index: 999;
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a {
+    padding: 14px 28px;
+    font-size: 1rem;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-primary);
+  }
+  .nav-links a:last-child { border-bottom: none; }
+  .nav-links .nav-cta {
+    margin: 12px 28px 0;
+    text-align: center;
+    border-radius: var(--radius-sm);
+    padding: 13px;
+  }
+
+  /* Hero */
+  .hero { min-height: auto; padding: 130px 0 80px; }
+  .hero-headline { font-size: clamp(2rem, 7vw, 3rem); }
+  .hero-sub { font-size: 1rem; }
+  .hero-actions { flex-direction: column; align-items: flex-start; }
+  .hero-stats { flex-wrap: wrap; gap: 16px; }
+  .stat-divider { display: none; }
+  .hero-scroll-hint { display: none; }
+
+  /* Services */
+  .services-grid { grid-template-columns: 1fr; }
+
+  /* Portfolio */
+  .portfolio-grid { grid-template-columns: 1fr; }
+
+  /* Process */
+  .step-content { flex-direction: column; align-items: center; text-align: center; }
+  .step-content p { margin: 0 auto; max-width: 300px; }
+
+  /* Testimonials */
+  .testimonials-grid { max-width: 100%; }
+
+  /* Blog */
+  .blog-side { grid-template-columns: 1fr; }
+
+  /* Contact Form */
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+  .contact-form { padding: 28px 24px; border-radius: var(--radius-lg); }
+
+  /* CTA banner */
+  .cta-banner .section { padding: 64px 0; }
+
+  /* Footer */
+  .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+  .footer-brand { grid-column: auto; }
+  .footer-bottom-inner { flex-direction: column; gap: 8px; text-align: center; }
+
+  /* Floating buttons */
+  .floating-actions { bottom: 20px; right: 18px; }
+  .float-btn { width: 48px; height: 48px; font-size: 1.2rem; }
+}
+
+/* ── Mobile (max 640px) ────────────────────────────────────── */
+@media (max-width: 640px) {
+
+  .container { padding: 0 18px; }
+  .section { padding: 52px 0; }
+
+  /* Buttons */
+  .btn { padding: 12px 20px; font-size: 0.85rem; }
+  .btn-large { padding: 14px 26px; font-size: 0.95rem; }
+
+  /* Hero */
+  .hero { padding: 110px 0 64px; }
+  .hero-badge { font-size: 0.75rem; }
+  .hero-headline { font-size: 2rem; }
+  .hero-sub { font-size: 0.95rem; }
+
+  /* Section headings */
+  .section-title { font-size: 1.7rem; }
+
+  /* Service card */
+  .service-card { padding: 24px; }
+
+  /* Pricing */
+  .pricing-grid { max-width: 100%; }
+  .pricing-card { padding: 28px 24px; }
+  .price-amount { font-size: 2.2rem; }
+
+  /* Why Us */
+  .advantage-item { padding: 16px 18px; }
+
+  /* Process */
+  .process-step { max-width: 100%; }
+
+  /* Testimonials */
+  .testimonial-card { padding: 24px; }
+
+  /* CTA */
+  .cta-text h2 { font-size: 1.5rem; }
+
+  /* Contact */
+  .contact-form { padding: 24px 18px; }
+  .channel-item { padding: 14px 16px; }
+
+  /* Blog */
+  .blog-body { padding: 18px; }
+
+  /* Footer */
+  .footer-top { padding: 48px 0; }
+  .social-links a { width: 32px; height: 32px; font-size: 0.8rem; }
+
+  /* Floating buttons — smaller, stacked tighter */
+  .floating-actions { gap: 8px; }
+  .float-btn { width: 44px; height: 44px; font-size: 1.1rem; }
+  .float-tooltip { display: none; }
+}
+
+/* ── Extra Small (max 480px) ───────────────────────────────── */
+@media (max-width: 480px) {
+
+  .hero-headline { font-size: 1.8rem; }
+  .hero-actions .btn { width: 100%; justify-content: center; }
+
+  .blog-featured h3 { font-size: 1.1rem; }
+
+  .process-connector { height: 24px; }
+
+  .footer-grid { gap: 20px; }
+
+  .pricing-card { padding: 24px 18px; }
+  .plan-price { flex-wrap: wrap; }
+  .price-amount { font-size: 2rem; }
+}
+
+/* ── Hover states on touch devices ────────────────────────── */
+@media (hover: none) {
+  .service-card:hover,
+  .portfolio-card:hover,
+  .blog-card:hover,
+  .testimonial-card:hover,
+  .advantage-item:hover,
+  .pricing-card:hover { transform: none; }
+
+  .float-btn:hover { transform: none; }
+  .portfolio-overlay { opacity: 1; background: rgba(8,12,20,0.5); }
+}
+
+/* ── Reduced motion preference ─────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  html { scroll-behavior: auto; }
+}
